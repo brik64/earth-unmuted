@@ -1,8 +1,8 @@
-![A remote seismic field station in a mountainous wilderness at blue hour](brand/cover.jpg)
+![BRIK64. Clocks agree. Both: wrong. Three seconds went by. The software counted three milliseconds.](brand/banner.jpg)
 
 # Earth, Unmuted
 
-**Rust · waveform alignment · private BRIK64 reference experiment**
+**Rust · waveform alignment · BRIK64 reference experiment**
 
 [Run the experiment](#run-it-locally) · [Test cases](fixtures/cases.json) · [Protocol](docs/PROTOCOL.md) · [Silent Errors](https://github.com/brik64/silent-errors-ai-science) · [BRIK64](https://brik64.tech/)
 
@@ -212,7 +212,7 @@ BRIK64 is building Logic Infrastructure for making software decisions explicit, 
 
 The next useful integration step is to let the BRIK64 CLI inspect this Rust source and produce a Logic Blueprint that preserves those checks, their data fields, the negative controls and the independent reference. The generated PCD should remain traceable to the source revision and fixture hash. A Blueprint would make the relationships easier to review, but it would not turn this bounded experiment into a seismic certification.
 
-Tracking: [BRIK64-316](https://linear.app/brik64/issue/BRIK64-316/rust-perfil-de-entrada-separado-de-la-emision). The public product context is available at [brik64.tech](https://brik64.tech). The repository is a private reference experiment while the scope and evidence are being reviewed.
+Read more about [BRIK64](https://brik64.tech/) and the [Silent Errors study](https://github.com/brik64/silent-errors-ai-science).
 
 ## Contributing without widening the claim
 
