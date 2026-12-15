@@ -11,8 +11,8 @@ The fixture format is intentionally **not miniSEED**. A reviewed miniSEED adapte
 ## What is runnable
 
 ```bash
-cargo test
-python3 tests/compare.py
+cargo test --locked --offline
+python3 -m tests.compare
 ```
 
 `src/lib.rs` contains the bounded source contract. `baseline/reference.py` independently computes timestamps and aligned values from the fixture fields. `fixtures/cases.json` labels the aligned sample, negative controls and reserved holdout.
