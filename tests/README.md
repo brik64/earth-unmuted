@@ -2,4 +2,4 @@
 
 Negative control: A duplicate record or invalid sample rate must not silently shift time.
 
-Required: a passing reference case, a deliberate disagreement, a boundary case and a reserved holdout. Do not mark tests as passing until the evidence exists.
+`cargo test` checks exact EU01 round-tripping, timestamp alignment and fail-closed malformed, duplicate and timestamp-mismatch cases. The tests do not establish miniSEED compatibility, seismic interpretation or Rust language coverage.

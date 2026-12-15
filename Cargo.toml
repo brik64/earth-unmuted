@@ -1,0 +1,9 @@
+[package]
+name = "earth-unmuted"
+version = "0.1.0"
+edition = "2021"
+description = "Bounded waveform alignment reference for BRIK64"
+license = "MIT"
+
+[lib]
+path = "src/lib.rs"

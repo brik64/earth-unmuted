@@ -1,0 +1,17 @@
+{
+  "aligned": {
+    "sample_rate_millihz": 1000,
+    "start_ns": 1700000000000000000,
+    "stations": [
+      {"station":"ALFA","samples":[12,-4,18,3]},
+      {"station":"BRAVO","samples":[8,2,11,5]}
+    ],
+    "expected_timestamps_ns":[1700000000000000000,1700000000001000000,1700000000002000000,1700000000003000000]
+  },
+  "negative": {
+    "duplicate_station":"ALFA",
+    "rate_mismatch_millihz":2000,
+    "start_mismatch_ns":1700000000000000001
+  },
+  "holdout_index": 3
+}

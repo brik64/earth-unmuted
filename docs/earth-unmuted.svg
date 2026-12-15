@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">Earth, Unmuted waveform alignment</title><desc id="desc">An authored dark seismogram illustration showing two synthetic stations aligned on one shared time axis.</desc>
+  <rect width="1200" height="560" fill="#0a1020"/><path d="M72 120 H1130 M72 280 H1130 M72 440 H1130" stroke="#23344e" stroke-width="2"/>
+  <text x="80" y="102" fill="#8eb2c7" font-family="Inter,Arial" font-size="20">ALFA</text><text x="80" y="262" fill="#8eb2c7" font-family="Inter,Arial" font-size="20">BRAVO</text>
+  <polyline points="160,120 230,120 260,107 282,137 310,119 350,120 385,84 410,158 440,120 500,120 530,112 560,133 600,120 670,120 710,94 740,146 780,120 860,120 900,111 930,133 1000,120" fill="none" stroke="#54d3ff" stroke-width="5"/>
+  <polyline points="160,280 230,280 260,270 290,290 320,280 390,280 425,251 450,309 475,280 530,280 565,272 600,292 630,280 700,280 735,260 770,301 800,280 870,280 910,270 940,290 1000,280" fill="none" stroke="#9cf6c8" stroke-width="5"/>
+  <g stroke="#f2a94c" stroke-width="2" stroke-dasharray="6 8"><path d="M425 80 V470"/><path d="M735 80 V470"/></g>
+  <rect x="720" y="390" width="350" height="74" rx="16" fill="#13243a" stroke="#2d5a78"/><text x="752" y="420" fill="#d9f4ff" font-family="Inter,Arial" font-size="21">EU01 fixture · 1 kHz</text><text x="752" y="448" fill="#8eb2c7" font-family="Inter,Arial" font-size="18">shared start · aligned samples</text>
+  <text x="72" y="510" fill="#8eb2c7" font-family="Inter,Arial" font-size="21">Synthetic waveform · miniSEED adapter remains a separate, reviewed scope</text>
+</svg>
