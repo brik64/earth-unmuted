@@ -1,0 +1,11 @@
+{
+  "project": "Earth, Unmuted",
+  "language": "Rust",
+  "industry": "Seismology",
+  "planned_entrypoint": "src/lib.rs",
+  "status": "scaffold",
+  "source": "https://service.earthscope.org/fdsnws/dataselect/1/",
+  "oracle": "Compare timestamps and exact decoded samples with an independently pinned reader.",
+  "negative_control": "A duplicate record or invalid sample rate must not silently shift time.",
+  "verification_status": "not_run"
+}
