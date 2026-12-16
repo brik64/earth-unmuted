@@ -214,13 +214,44 @@ The next useful integration step is to let the BRIK64 CLI inspect this Rust sour
 
 Read more about [BRIK64](https://brik64.tech/) and the [Silent Errors study](https://github.com/brik64/silent-errors-ai-science).
 
-## Contributing without widening the claim
+## Inspect with BRIK64 CLI v0.1.8
 
-Contributions are welcome when they preserve the boundary of the experiment. A useful contribution might add a fixture that exposes a new failure mode, improve the independent comparison, make the frame specification clearer or add a test that demonstrates why a malformed record must fail closed.
+The supported BRIK64 v0.1.8 profile can extract the reviewed EU01 alignment decision from this repository:
 
-Before adding an input, label whether it is a training-style example, a holdout or a negative control. Keep synthetic data marked as synthetic. Do not copy station data into the repository without recording its source, licence, retrieval date and hash. Do not describe EU01 as miniSEED in an issue, chart title or commit message.
+```bash
+brik64 extract . --out ../earth-unmuted-blueprint
+```
 
-For code changes, run both local commands and explain which invariant the change protects. If a change affects the frame layout, alignment rule, reference oracle or generated PCD contract, treat earlier evidence as a baseline and repeat the comparison.
+Open the generated Markdown, Mermaid and JSON views in the output directory. Add `--validate` when you want the closed PCD cases checked by the hosted validator:
+
+```bash
+brik64 extract . --out ../earth-unmuted-blueprint --validate
+```
+
+The extraction profile is bounded to the EU01 frame and alignment decision represented by `src/lib.rs`. It does not claim general Rust coverage, miniSEED support or seismic interpretation. Workspace is the preferred place to review the visual Blueprint. The v0.1.9 review contract uses Markdown, Mermaid and JSON as its agent-facing outputs.
+
+## v0.1.8 evidence baseline
+
+The baseline source revision is `330f877`, evaluated with CLI v0.1.8 and the `rust-align-v1` profile. The run produced five PCD cases: four PASS cases and one deliberate REJECT exposing the millihertz-to-time unit discrepancy. The independent Python oracle and the Workspace run are part of the release evidence linked from the [v0.1.8 release](https://github.com/brik64/brik64/releases/tag/v0.1.8).
+
+For each future version, record the source revision, CLI and engine versions, profile name, fixture and source hashes, every PCD hash, expected and observed values, verdicts, skipped cases and the comparison with the previous baseline. If the result is unchanged, record that explicitly. If extraction improves or a case becomes unsupported, record the change and its reason.
+
+## Fork and experiment
+
+This repository is a bounded reference for learning, comparison and Logic Blueprint experiments. Fork it freely and keep your own research branch. The project does not run an open collaboration programme or promise to merge upstream changes.
+
+Run the local checks from the repository root:
+
+```bash
+cargo test --locked --offline
+python3 -m tests.compare
+```
+
+When a fork changes the Rust source, Python oracle, EU01 frame, fixture, units or alignment rule, record the commit, runtime, fixture hash, expected results and observed results. Keep malformed frames, rate mismatches, duplicate stations and the reserved holdout visible. Do not add credentials, personal data, station telemetry, unlicensed material or hand-written PCDs described as generated.
+
+Useful fork experiments include adding a labelled boundary case, writing an independent oracle, comparing a new CLI extraction profile, or testing how a unit correction changes the timestamp discrepancy. A broader Rust or seismic-format claim requires a new profile and new evidence. An upstream pull request is optional and may be declined when it falls outside this narrow reference scope.
+
+For AI-assisted changes, review the complete diff and run the local commands before drawing a conclusion. Read [CONTRIBUTING.md](CONTRIBUTING.md) for the repository rules and [SECURITY.md](SECURITY.md) for private reports.
 
 ## A compact review checklist
 
@@ -237,7 +268,7 @@ The central question is modest and useful: when two numbers are placed on one ti
 
 ## License and status
 
-The crate declares the MIT license in [`Cargo.toml`](Cargo.toml). The current project status is `bounded-reference`, with local-reference tests and synthetic labelled records only. Generated PCDs, a reviewed miniSEED adapter and broader scientific claims are future work.
+The crate and repository are available under the [MIT License](LICENSE), as declared in [`Cargo.toml`](Cargo.toml). The current project status is `bounded-reference`, with local-reference tests and synthetic labelled records only. Generated PCDs, a reviewed miniSEED adapter and broader scientific claims are future work.
 
 ---
 
