@@ -214,21 +214,23 @@ The next useful integration step is to let the BRIK64 CLI inspect this Rust sour
 
 Read more about [BRIK64](https://brik64.tech/) and the [Silent Errors study](https://github.com/brik64/silent-errors-ai-science).
 
-## Inspect with BRIK64 CLI v0.1.8
+## Inspect with BRIK64 CLI v0.1.9
 
-The supported BRIK64 v0.1.8 profile can extract the reviewed EU01 alignment decision from this repository:
+The supported BRIK64 v0.1.9 profile can extract the reviewed EU01 alignment decision from this repository:
 
 ```bash
 brik64 extract . --out ../earth-unmuted-blueprint
 ```
 
-Open the generated Markdown, Mermaid and JSON views in the output directory. Add `--validate` when you want the closed PCD cases checked by the hosted validator:
+Review `logic.mmd` and `report.json`. Keep `eva-library.json` beside the PCDs. Add `--validate` when you want the closed PCD cases checked by the hosted validator:
 
 ```bash
-brik64 extract . --out ../earth-unmuted-blueprint --validate
+brik64 extract . --out ../earth-unmuted-validation --validate
 ```
 
 The extraction profile is bounded to the EU01 frame and alignment decision represented by `src/lib.rs`. It does not claim general Rust coverage, miniSEED support or seismic interpretation. Workspace is the preferred place to review the visual Blueprint. The v0.1.9 review contract uses Markdown, Mermaid and JSON as its agent-facing outputs.
+
+The [v0.1.9 comparison](docs/RELEASE-COMPARISON.md) records new circuit hashes and unchanged verdicts for the five cases.
 
 ## v0.1.8 evidence baseline
 
