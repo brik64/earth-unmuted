@@ -232,7 +232,7 @@ The extraction profile is bounded to the EU01 frame and alignment decision repre
 
 ## v0.1.8 evidence baseline
 
-The baseline source revision is `330f877`, evaluated with CLI v0.1.8 and the `rust-align-v1` profile. The run produced five PCD cases: four PASS cases and one deliberate REJECT exposing the millihertz-to-time unit discrepancy. The independent Python oracle and the Workspace run are part of the release evidence linked from the [v0.1.8 release](https://github.com/brik64/brik64/releases/tag/v0.1.8).
+The baseline source revision is `330f877`, evaluated with CLI v0.1.8 and the `rust-align-v1` profile. The run produced five PCD cases: four PASS cases and one deliberate REJECT exposing the millihertz-to-time unit discrepancy. See the [per-case results and PCD hashes](docs/RELEASE-COMPARISON.md).
 
 For each future version, record the source revision, CLI and engine versions, profile name, fixture and source hashes, every PCD hash, expected and observed values, verdicts, skipped cases and the comparison with the previous baseline. If the result is unchanged, record that explicitly. If extraction improves or a case becomes unsupported, record the change and its reason.
 
@@ -268,7 +268,7 @@ The central question is modest and useful: when two numbers are placed on one ti
 
 ## License and status
 
-The crate and repository are available under the [MIT License](LICENSE), as declared in [`Cargo.toml`](Cargo.toml). The current project status is `bounded-reference`, with local-reference tests and synthetic labelled records only. Generated PCDs, a reviewed miniSEED adapter and broader scientific claims are future work.
+The crate and repository are available under the [MIT License](LICENSE), as declared in [`Cargo.toml`](Cargo.toml). The extraction profile covers synthetic timing and alignment cases. A reviewed miniSEED adapter remains future work.
 
 ---
 
